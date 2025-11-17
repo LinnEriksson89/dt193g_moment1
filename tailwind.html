@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/tailwind/main.css">
+    <title>DT193G - Moment 1</title>
+</head>
+
+<body class="text-amber-950 font-sans bg-amber-400">
+    <div class="lg:m-auto lg:p-3 max-w-4xl bg-amber-50 p-4 border border-amber-950">
+        <header>
+            <h1 class="text-3xl font-bold font-mono text-center p-6">DT193G - Moment 1</h1>
+        </header>
+        <nav">
+            <ul>
+                <a href="index.html">
+                    <li
+                        class="rounded-lg border border-amber-950 bg-amber-500 max-w-full p-1.5 m-1 md:max-w-fit md:float-left md:px-4">
+                        Start</li>
+                </a>
+                <a href="tailwind.html" class="text-amber-50">
+                    <li
+                        class="rounded-lg border border-amber-50 bg-amber-700 max-w-full p-1.5 m-1 md:max-w-fit md:float-left md:px-4">
+                        Tailwind</li>
+                </a>
+                <a href="bootstrap.html">
+                    <li
+                        class="rounded-lg border border-amber-950 bg-amber-500 max-w-full p-1.5 m-1 md:max-w-fit md:float-left md:px-4">
+                        Bootstrap</li>
+                </a>
+                <a href="publication.html">
+                    <li
+                        class="rounded-lg border border-amber-950 bg-amber-500 max-w-full p-1.5 m-1 md:max-w-fit md:float-left md:px-4">
+                        Publicering</li>
+                </a>
+            </ul>
+            </nav>
+            <main class="space-x-1 clear-both">
+                <h2 class="text-2xl font-bold font-mono pt-6">Tailwind</h2>
+                <p class="p2 max-w-lg mb-4">Den här undersidan är skapad med <a href="https://tailwindcss.com/" class="underline">Tailwind</a>
+                    som CSS. Det här var första gången jag arbetade med Tailwind och jag upplevde det som ganska rörigt
+                    att göra det i den här typen av projekt. Dels var det ganska osmidigt att komma igång med det
+                    överhuvudtaget och dels så upplevde jag att HTML-koden blev väldigt rörig av att ha en miljard
+                    klasser på varenda grej. Speciellt frustrerande var det att man behövde justera enkla saker som man
+                    normalt får "gratis" och trots detta ser sidan olika ut i chrome vs firefox.</p>
+                <p class="p2 max-w-lg mb-4">Det var också väldigt frustrerande att man i princip var nybörjare igen, plötsligt visste jag inte
+                    grundläggande saker som hur man gör en border-radius eller vad kommandot för en viss padding är. Jag
+                    kan dock tänka mig att tailwind upplevs smidigt om man har hållit på med det mycket och har lärt sig
+                    dom grundläggande grejerna utantill. Det är tydligt att det är ett kraftfullt verktyg!</p>
+
+                <h3 class="text-xl font-bold font-mono pt-4">Tabell:</h3>
+                <table class="border-collapse table-auto border max-w-full">
+                    <thead class="bg-amber-500 border-b-amber-800 border-b-2">
+                        <tr>
+                            <th class="p-2">Titel</th>
+                            <th class="p-2">Recension</th>
+                            <th class="p-2">Betyg</th>
+                            <th class="p-2">Genre</th>
+                            <th class="p-2">Barntillåten</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border">
+                            <td class="p-2">Lejonkungen 3</td>
+                            <td class="p-2">En film som visar på en viss självdistans hos Disney och som bjuder på många
+                                skratt.</td>
+                            <td class="p-2">4,0</td>
+                            <td class="p-2">Komedi</td>
+                            <td class="p-2">Ja</td>
+                        </tr>
+                        <tr class="border bg-amber-100">
+                            <td class="p-2">Fight club</td>
+                            <td class="p-2">En av 1900-talets mest missförstådda filmer, men riktigt bra för den som har
+                                analysförmågan.</td>
+                            <td class="p-2">5,0</td>
+                            <td class="p-2">Drama</td>
+                            <td class="p-2">Nej</td>
+                        </tr>
+                        <tr class="border">
+                            <td class="p-2">Cabin Fever</td>
+                            <td class="p-2">En modern klassiker med stora mängder body horror.</td>
+                            <td class="p-2">3,5</td>
+                            <td class="p-2">Skräck</td>
+                            <td class="p-2">Nej</td>
+                        </tr>
+                        <tr class="border bg-amber-100">
+                            <td class="p-2">The Boondock Saints</td>
+                            <td class="p-2">En historia om hämnd där man har en väldigt estetisk skildring av våld och
+                                religion.</td>
+                            <td class="p-2">4,5</td>
+                            <td class="p-2">Action</td>
+                            <td class="p-2">Nej</td>
+                        </tr>
+                        <tr class="border-amber-200">
+                            <td class="p-2">Bridget Jones dagbok</td>
+                            <td class="p-2">En komedi som verkligen inte har åldrats väl, och det är väl det snällaste
+                                jag kan säga om den.</td>
+                            <td class="p-2">1,0</td>
+                            <td class="p-2">Komedi</td>
+                            <td class="p-2">Nej</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h3 class="text-xl font-bold font-mono pt-4">Formulär:</h3>
+                <form action="#" class="p-2">
+                    <fieldset
+                        class="border border-amber-950 rounded-md p-2 grid md:grid-cols-2 md:grid-rows-6 gap-2 max-w-full">
+                        <legend class="font-mono font-bold p-2">Filmrecension:</legend>
+                        <label for="title" class="md:col-start-1">Titel: </label>
+                        <input type="text" name="title" id="title" class="p-1 border rounded-md border-amber-950">
+                        </br>
+
+                        <label for="grade" class="md:col-start-1">Betyg: </label>
+                        <input type="range" name="grade" id="grade" min="1" max="5" step="0.5" value="3">
+                        </br>
+
+                        <label for="review" class="md:col-start-1">Recension: </label>
+                        <textarea name="review" id="review" class="p-1 border rounded-md border-amber-950"></textarea>
+                        </br>
+
+                        <label for="kidfriendly" class="md:col-start-1">Barntillåten: </label>
+                        <input type="checkbox" name="kidfriendly" id="kidfriendly"
+                            class="p-1 border rounded-md border-amber-950">
+                        </br>
+
+                        <label for="genre" class="md:col-start-1">Genre: </label>
+                        <select name="genre" id="genre" class="p-1 border rounded-md border-amber-950 md:col-start-2">
+                            <option value="horror">Skräck</option>
+                            <option value="comedy">Komedi</option>
+                            <option value="action">Action</option>
+                            <option value="drama">Drama</option>
+                        </select>
+                        </br>
+
+                        <input type="reset" value="Rensa formulär"
+                            class="p-1 border rounded-md border-amber-950 md:col-start-1 hover:bg-amber-700 hover:text-amber-50">
+                        <input type="submit" value="Skicka formulär"
+                            class="p-1 border rounded-md border-amber-950 hover:bg-amber-700 hover:text-amber-50">
+                    </fieldset>
+                </form>
+            </main>
+            <footer class="mt-5">
+                <p class="text-center">Webbplats skapad som en del av <a
+                        href="https://www.miun.se/utbildning/kursplaner-och-utbildningsplaner/DT193G/"
+                        class="underline">Fullstack-utveckling med
+                        ramverk</a> av <a href="mailto:lier2209@student.miun.se" class="underline">Linn Eriksson</a>.
+                </p>
+            </footer>
+    </div>
+</body>
+
+</html>

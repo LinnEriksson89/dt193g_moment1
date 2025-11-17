@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DT193G - Moment 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class=" mx-auto-md d-md-flex text-bg-warning">
+    <div class="col"></div>
+    <div class="col-6-md border border-dark border-4 rounded">
+        <header class="p-3 m-0 text-bg-dark">
+            <h1 class="font-monospace text-center">DT193G - Moment 1</h1>
+        </header>
+        <nav class="navbar text-bg-light p-2">
+            <ul class="navbar-nav nav-underline flex-column flex-sm-row">
+                <li class="nav-item"><a href="index.html" class="nav-link">Start</a></li>
+                <li class="nav-item"><a href="tailwind.html" class="nav-link">Tailwind</a></li>
+                <li class="nav-item"><a href="bootstrap.html" class="nav-link active">Bootstrap</a></li>
+                <li class="nav-item"><a href="publication.html" class="nav-link">Publicering</a></li>
+            </ul>
+        </nav>
+        <main class="p-2 card">
+            <h2 class="font-monospace">Bootstrap</h2>
+            <p>Den här undersidan använder <a href="https://getbootstrap.com/">Bootstrap</a> som CSS-ramverk. Det här
+                var första gången jag arbetade med Bootstrap och jag upplevde det som väldigt frustrerande då jag inte
+                ens fick till grundläggande saker som hur jag ville att menyn skulle fungera. Jag lyckades inte heller
+                förstå hur man lägger till egna färger i bootstrap, så sidan ser ut därefter. Utöver det upplever jag
+                samma sak som med tailwind, att HTML-koden blev rörig och att det var frustrerande att vara nybörjare
+                igen.</p>
+
+            <p>Fördelen med bootstrap är såklart att det är väldigt snabbt och enkelt om man inte bryr sig i detaljerna.
+                Vill man bara ha ut en site som fungerar och inte ser ut som ren HTML men har vissa grundläggande
+                designfeatures så är bootstrap säkert väldigt användbart. Själv föredrar jag den valfrihet som kommer
+                med att skriva CSS-koden själv.</p>
+
+            <h3 class="font-monospace">Tabell:</h3>
+            <div class="table-responsive-md">
+                <table class="table table-striped">
+                    <thead
+                        class="table-dark border-bottom border-warning border-5 border-top-0 border-end-0 border-start-0">
+                        <tr>
+                            <th>Titel</th>
+                            <th>Recension</th>
+                            <th>Betyg</th>
+                            <th>Genre</th>
+                            <th>Barntillåten</th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-hover">
+                        <tr>
+                            <td>Lejonkungen 3</td>
+                            <td>En film som visar på en viss självdistans hos Disney och som bjuder på många skratt.
+                            </td>
+                            <td>4,0</td>
+                            <td>Komedi</td>
+                            <td>Ja</td>
+                        </tr>
+                        <tr>
+                            <td>Fight club</td>
+                            <td>En av 1900-talets mest missförstådda filmer, men riktigt bra för den som har
+                                analysförmågan.
+                            </td>
+                            <td>5,0</td>
+                            <td>Drama</td>
+                            <td>Nej</td>
+                        </tr>
+                        <tr>
+                            <td>Cabin Fever</td>
+                            <td>En modern klassiker med stora mängder body horror.</td>
+                            <td>3,5</td>
+                            <td>Skräck</td>
+                            <td>Nej</td>
+                        </tr>
+                        <tr>
+                            <td>The Boondock Saints</td>
+                            <td>En historia om hämnd där man har en väldigt estetisk skildring av våld och religion.
+                            </td>
+                            <td>4,5</td>
+                            <td>Action</td>
+                            <td>Nej</td>
+                        </tr>
+                        <tr>
+                            <td>Bridget Jones dagbok</td>
+                            <td>En komedi som verkligen inte har åldrats väl, och det är väl det snällaste jag kan säga
+                                om
+                                den.</td>
+                            <td>1,0</td>
+                            <td>Komedi</td>
+                            <td>Nej</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="font-monospace">Formulär:</h3>
+            <form action="#">
+                <fieldset>
+                    <legend>Filmrecension:</legend>
+                    <label for="title" class="form-label">Titel</label>
+                    <input type="text" name="title" id="title" class="form-control">
+                    </br>
+
+                    <label for="grade" class="form-label">Betyg</label>
+                    <input type="range" name="grade" id="grade" min="1" max="5" step="0.5" value="3" class="form-range">
+                    </br>
+
+                    <label for="review" class="form-label">Recension</label>
+                    <textarea name="review" id="review" class="form-control"></textarea>
+                    </br>
+
+                    <label for="kidfriendly" class="form-check-label">Barntillåten</label>
+                    <input type="checkbox" name="kidfriendly" id="kidfriendly" class="form-check-input">
+                    </br>
+
+                    <label for="genre" class="form-label">Genre</label>
+                    <select name="genre" id="genre" class="form-select">
+                        <option value="horror">Skräck</option>
+                        <option value="comedy">Komedi</option>
+                        <option value="action">Action</option>
+                        <option value="drama">Drama</option>
+                    </select>
+                    </br>
+
+                    <input type="reset" value="Rensa formulär" class="btn btn-primary">
+                    <input type="submit" value="Skicka formulär" class="btn btn-primary">
+                </fieldset>
+            </form>
+        </main>
+        <footer class="p-4 text-bg-light">
+            <p class="text-center">Webbplats skapad som en del av <a
+                    href="https://www.miun.se/utbildning/kursplaner-och-utbildningsplaner/DT193G/">Fullstack-utveckling
+                    med
+                    ramverk</a> av <a href="mailto:lier2209@student.miun.se">Linn Eriksson</a>.</p>
+        </footer>
+    </div>
+    <div class="col"></div>
+</body>
+
+</html>
