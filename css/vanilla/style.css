@@ -1,0 +1,159 @@
+/* DT193G - Fullstack-utveckling med ramverk
+ * Moment 1
+ * Linn Eriksson, HT25
+ */
+
+html {
+    /*62.5% of 16px => 10px*/
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #193;
+}
+
+#wrapper {
+    background-color: #f1f1f1;
+    border-radius: 10px;
+}
+
+/*Headers*/
+h1 {
+    font-size: 3.2em;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    padding: 4%;
+}
+
+h2 {
+    font-size: 2.4em;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 2%;
+    margin: 2%;
+    border-bottom: #193 2px solid;
+}
+
+h3 {
+    font-size: 1.8em;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/*Text in paragraphs and lists*/
+p,
+ul {
+    font-size: 1.6em;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    padding: 2%;
+    margin: 2%;
+
+    &.center {
+        text-align: center;
+    }
+
+    & a {
+        color: #193;
+    }
+
+    & a:visited {
+        color: #000;
+    }
+}
+
+
+/*Navigation*/
+nav {
+    padding: 2%;
+    width: 95%;
+
+    & ul {
+        padding: 0;
+    }
+
+    & li {
+        list-style: none;
+    }
+
+
+    & a {
+        font-weight: bold;
+        text-decoration: none;
+        color: #000;
+        display: block;
+        padding: 12px;
+        background-color: #193;
+        margin: 4px;
+        border: 2px solid #084517;
+        border-radius: 10px;
+        text-align: center;
+
+        &:visited {
+            color: #000;
+        }
+
+        &:hover,
+        &:active {
+            background-color: #084517;
+            color: #fff;
+        }
+    }
+
+    & a.current {
+        background-color: #14b83d;
+        border: 2px dashed #084517;
+    }
+
+}
+
+/*General design*/
+header {
+    border-bottom: 2px solid #084517;
+}
+
+footer {
+    border-top: 2px solid #084517;
+    text-align: center;
+}
+
+/*Design for non-mobile-screen (aka over 450px width)*/
+@media only screen and (min-width: 450px) {
+
+    /*General design*/
+    #wrapper {
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    /*Remove padding to not create as much dead white space*/
+    h2 {
+        padding: 0;
+    }
+
+    /*Shorter paragrafs to increase readability*/
+    p {
+        max-width: 650px;
+        padding: 0;
+
+        &.center {
+            max-width: 100%;
+            padding: 2%;
+        }
+    }
+
+    /*Navigationlist on larger screens*/
+    nav {
+        & a {
+            float: left;
+        }
+
+        &::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+    }
+}
